@@ -1,4 +1,4 @@
- # Technical Architecture — Trial by Stake
+# Technical Architecture — Trial by Stake
 
 ## Overview
 
@@ -152,6 +152,22 @@ Verification result written on-chain
       ↓
 Automatic payout / forfeiture executed by smart contract
 ```
+
+---
+
+## Zero Knowledge Proof Layer (Planned)
+
+To protect the privacy of users submitting sensitive proof documents, Trial by Stake plans to integrate Zero Knowledge Proofs (ZKP) into the verification layer. ZKP allows the AI to cryptographically verify that a user completed a task without exposing the underlying proof document publicly on-chain.
+
+For example — a user proving they completed a medical certification can have their achievement verified without revealing personal health documents to the platform, other participants, or the public. The proof of completion is confirmed; the contents remain private.
+
+This is particularly important for:
+- Professional certifications containing personal information
+- Financial goal completions involving sensitive account data
+- Health and fitness goals with private medical context
+- Business milestones with confidential company information
+
+ZKP integration will be implemented in Phase 2 using 0G's ZK infrastructure, adding a privacy layer on top of the existing 0G Compute verification flow.
 
 ---
 
